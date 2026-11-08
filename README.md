@@ -30,7 +30,7 @@ Indexed indirect draws as `RhiCommand::Extension`.
 
 ## Status
 
-Version 0.2.0. Backends do not depend on this crate. Any other feature id or opcode returns unsupported inside the backend.
+Version 0.3.0. Backends do not depend on this crate. Any other feature id or opcode returns unsupported inside the backend.
 
 ## License
 
